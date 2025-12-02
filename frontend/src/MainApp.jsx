@@ -22,7 +22,7 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 
 // Use localhost for dev, or your deployed URL
-export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL;
+const API_BASE_URL = "https://j-back.onrender.com"; 
 
 // --- CSS STYLES ---
 const styles = `
