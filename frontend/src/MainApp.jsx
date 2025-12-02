@@ -22,7 +22,7 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 
 // Use localhost for dev, or your deployed URL
-const API_BASE_URL = "https://j-back.onrender.com"; 
+const API_BASE_URL = "https://judicio-v2-1.onrender.com"; 
 
 // --- CSS STYLES ---
 const styles = `
